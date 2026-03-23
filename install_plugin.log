@@ -1,0 +1,21 @@
+npm error code ERESOLVE
+npm error ERESOLVE unable to resolve dependency tree
+npm error
+npm error While resolving: persona-portfolio@0.0.0
+npm error Found: vite@5.4.21
+npm error node_modules/vite
+npm error   dev vite@"^5.0.0" from the root project
+npm error
+npm error Could not resolve dependency:
+npm error peer vite@"^8.0.0" from @vitejs/plugin-react@6.0.1
+npm error node_modules/@vitejs/plugin-react
+npm error   dev @vitejs/plugin-react@"*" from the root project
+npm error
+npm error Fix the upstream dependency conflict, or retry
+npm error this command with --force or --legacy-peer-deps
+npm error to accept an incorrect (and potentially broken) dependency resolution.
+npm error
+npm error
+npm error For a full report see:
+npm error /home/jeremykamber/.npm/_logs/2026-03-23T06_18_37_131Z-eresolve-report.txt
+npm error A complete log of this run can be found in: /home/jeremykamber/.npm/_logs/2026-03-23T06_18_37_131Z-debug-0.log
